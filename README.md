@@ -1,4 +1,4 @@
-# CBE Agent Core
+# Agent Core
 
 A minimal, Python-first, Pi-inspired agent harness for the CBE Devs workshop. No example agent, predefined skills, domain data, UI or application. Create your own agent by extending the core.
 
